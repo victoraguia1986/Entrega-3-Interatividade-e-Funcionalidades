@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ONG Esperança Viva</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>ONG Esperança Viva</h1>
+    <nav>
+      <div class="menu-toggle" aria-label="Abrir menu" role="button" tabindex="0">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+      <ul>
+        <li><a href="#home" data-link>Início</a></li>
+        <li>
+          <a href="#projetos" data-link>Projetos</a>
+          <ul class="submenu">
+            <li><a href="#projetos#espaco" data-link>Espaço Melhor</a></li>
+            <li><a href="#projetos#maos" data-link>Mãos que Constroem</a></li>
+            <li><a href="#projetos#sementes" data-link>Sementes do Saber</a></li>
+          </ul>
+        </li>
+        <li><a href="#cadastro" data-link>Cadastro</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- local onde o JS fará render das "páginas" -->
+  <main id="app" role="main"></main>
+
+  <footer>
+    <p>Entrega II – CSS3. &copy; 2025 ONG Esperança Viva</p>
+  </footer>
+
+  <!-- placeholder para mensagens (alertas) -->
+  <div id="toast-container" aria-live="polite" style="position: fixed; right: 16px; bottom: 16px;"></div>
+</body>
+</html>
